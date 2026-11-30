@@ -2,7 +2,7 @@
 
 **Team member at [Salvor Labs](https://github.com/SalvorLabs)** · Community tooling and AI agent workflows · Türkiye
 
-I build the bots and tools that run the Salvor community, test AI coding agents on real projects, and contribute to [Salvor](https://github.com/SalvorLabs/Salvor), a repo-native memory layer for coding agents.
+I build Telegram bots and tools for the Salvor community, test AI coding agents on real projects, and contribute to [Salvor](https://github.com/SalvorLabs/Salvor), a repo-native memory layer for coding agents.
 
 ### Focus
 
