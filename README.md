@@ -1,12 +1,25 @@
-### Hi, I'm Ümit (nitrateX) 👋
+## Ümit · nitrateX
 
-Team member at **[Salvor Labs](https://github.com/SalvorLabs)** — I build Telegram bots, AI agent workflows and small web tools, and help run the Salvor community.
+**Team member at [Salvor Labs](https://github.com/SalvorLabs)** · Community tooling and AI agent workflows · Türkiye
 
-**What I work on**
-- 🤖 Salvor community bots on Telegram: FAQ bot with a team Q&A loop, contributor rewards bot, team time bot, community moderation
-- 🧠 Contributor to [Salvor](https://github.com/SalvorLabs/Salvor), a repo-native memory layer for AI coding agents: protocol fixes, plugin fixes, docs and field reports
-- 🧪 Real-world testing of AI agents (Claude Code, Codex) on live projects
+I build the bots and tools that run the Salvor community, test AI coding agents on real projects, and contribute to [Salvor](https://github.com/SalvorLabs/Salvor), a repo-native memory layer for coding agents.
 
+### Focus
 
+- **Community automation:** Telegram bots for the Salvor community: an FAQ bot whose unanswered questions go to a team Q&A loop, a contributor-rewards bot with team review, a team time-zone bot, moderation and scam alerts. Hardened webhooks, automated encrypted backups.
+- **AI agent workflows:** field-testing Claude Code and Codex on live codebases, A/B trials of agent memory, and writing up what works and what breaks.
+- **Open source:** protocol, plugin and documentation fixes and field reports for Salvor.
 
-📫 X: [@nitraeX](https://x.com/nitraeX)
+### Selected work
+
+- [Salvor pull requests](https://github.com/SalvorLabs/Salvor/pulls?q=is%3Apr+author%3Anitrate07): deferred-finding lifecycle fix, plugin launch fix, security and upgrade docs
+- [Salvor issues and field reports](https://github.com/SalvorLabs/Salvor/issues?q=is%3Aissue+author%3Anitrate07)
+- [salary-calculator](https://github.com/ismailersoy82/salary-calculator): review and tests for a Turkish gross-to-net salary calculator
+
+### Stack
+
+PHP · Python · JavaScript · Bash · Telegram Bot API · Claude Code · Codex
+
+### Contact
+
+X: [@nitraeX](https://x.com/nitraeX)
