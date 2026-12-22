@@ -13,6 +13,7 @@ I build Telegram bots and tools for the Salvor community, test AI coding agents 
 ### Selected work
 
 - [Salvor guides and field tests](https://nitratex.com/salvor/)
+- [coding-agent-tests](https://github.com/nitrate07/coding-agent-tests): raw results of five tests with Claude Code and Codex (memory notes, forgetting, answer language, instruction files, Salvor)
 - [Salvor pull requests](https://github.com/SalvorLabs/Salvor/pulls?q=is%3Apr+author%3Anitrate07): deferred-finding lifecycle fix, plugin launch fix, security and upgrade docs
 - [Salvor issues and field reports](https://github.com/SalvorLabs/Salvor/issues?q=is%3Aissue+author%3Anitrate07)
 - [salary-calculator](https://github.com/ismailersoy82/salary-calculator): review and tests for a Turkish gross-to-net salary calculator
